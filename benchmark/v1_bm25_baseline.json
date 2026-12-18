@@ -1,0 +1,136 @@
+{
+  "metrics": {
+    "total_queries": 12,
+    "Recall@1": 1.0,
+    "Recall@3": 1.0,
+    "MRR@3": 1.0
+  },
+  "runs": [
+    {
+      "query_id": "q01",
+      "query": "Сформулируй первый признак равенства треугольников",
+      "expected_doc_id": "geom_01",
+      "retrieved_ids": [
+        "geom_01",
+        "geom_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q02",
+      "query": "Равенство треугольников по двум сторонам и углу между ними",
+      "expected_doc_id": "geom_01",
+      "retrieved_ids": [
+        "geom_01",
+        "geom_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q03",
+      "query": "Теорема Пифагора формулировка",
+      "expected_doc_id": "geom_02",
+      "retrieved_ids": [
+        "geom_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q04",
+      "query": "Чему равен квадрат гипотенузы в прямоугольном треугольнике",
+      "expected_doc_id": "geom_02",
+      "retrieved_ids": [
+        "geom_02",
+        "geom_01"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q05",
+      "query": "Свойство смежных углов",
+      "expected_doc_id": "geom_03",
+      "retrieved_ids": [
+        "geom_03"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q06",
+      "query": "Чему равна сумма двух смежных углов",
+      "expected_doc_id": "geom_03",
+      "retrieved_ids": [
+        "geom_03"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q07",
+      "query": "Определение квадратного уравнения",
+      "expected_doc_id": "alg_01",
+      "retrieved_ids": [
+        "alg_01",
+        "alg_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q08",
+      "query": "Уравнение второй степени с иксом в квадрате",
+      "expected_doc_id": "alg_01",
+      "retrieved_ids": [
+        "alg_01",
+        "alg_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q09",
+      "query": "Формула дискриминанта и количество корней",
+      "expected_doc_id": "alg_02",
+      "retrieved_ids": [
+        "alg_02"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q10",
+      "query": "Как понять сколько корней у квадратного уравнения",
+      "expected_doc_id": "alg_02",
+      "retrieved_ids": [
+        "alg_02",
+        "alg_01"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q11",
+      "query": "Площадь трапеции по критериям ОГЭ",
+      "expected_doc_id": "oge_01",
+      "retrieved_ids": [
+        "oge_01"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "q12",
+      "query": "Как найти площадь трапеции через основания и высоту",
+      "expected_doc_id": "oge_01",
+      "retrieved_ids": [
+        "oge_01"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}
