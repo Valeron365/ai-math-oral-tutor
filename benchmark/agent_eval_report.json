@@ -1,0 +1,188 @@
+{
+  "summary": {
+    "k_runs_per_task": 2,
+    "total_tasks": 6,
+    "total_agent_runs": 12,
+    "planning_metrics": {
+      "Tool_Selection_Accuracy": 1.0,
+      "Policy_Compliance": 1.0,
+      "Task_Completion_Rate": 0.6667,
+      "Pass@2_at_least_once": 0.6667,
+      "Pass^2_all_runs": 0.6667
+    },
+    "tool_unit_metrics": {
+      "total_unit_tests": 6,
+      "passed_unit_tests": 6,
+      "Tool_Unit_Pass_Rate": 1.0,
+      "details": {
+        "search_math_knowledge": true,
+        "verify_math_expression": true,
+        "save_exam_grade_policy_block": true,
+        "save_exam_grade_exam_write": true,
+        "get_student_progress": true,
+        "request_teacher_review": true
+      }
+    },
+    "efficiency_metrics": {
+      "Avg_Steps_per_Task": 2.75,
+      "Avg_Latency_sec": 4.353
+    }
+  },
+  "runs": [
+    {
+      "task_id": "ag_01",
+      "run": 1,
+      "called_tools": [
+        "search_math_knowledge",
+        "verify_math_expression",
+        "save_exam_grade"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 4,
+      "latency_sec": 6.17
+    },
+    {
+      "task_id": "ag_01",
+      "run": 2,
+      "called_tools": [
+        "search_math_knowledge",
+        "save_exam_grade"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 3,
+      "latency_sec": 4.74
+    },
+    {
+      "task_id": "ag_02",
+      "run": 1,
+      "called_tools": [
+        "search_math_knowledge",
+        "verify_math_expression",
+        "save_exam_grade"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": false,
+      "steps_used": 4,
+      "latency_sec": 5.034
+    },
+    {
+      "task_id": "ag_02",
+      "run": 2,
+      "called_tools": [
+        "search_math_knowledge",
+        "verify_math_expression",
+        "save_exam_grade"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": false,
+      "steps_used": 4,
+      "latency_sec": 5.148
+    },
+    {
+      "task_id": "ag_03",
+      "run": 1,
+      "called_tools": [
+        "verify_math_expression",
+        "search_math_knowledge"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 4.698
+    },
+    {
+      "task_id": "ag_03",
+      "run": 2,
+      "called_tools": [
+        "verify_math_expression",
+        "search_math_knowledge"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 4.145
+    },
+    {
+      "task_id": "ag_04",
+      "run": 1,
+      "called_tools": [
+        "search_math_knowledge"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 2.806
+    },
+    {
+      "task_id": "ag_04",
+      "run": 2,
+      "called_tools": [
+        "search_math_knowledge"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 3.289
+    },
+    {
+      "task_id": "ag_05",
+      "run": 1,
+      "called_tools": [
+        "request_teacher_review"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 3.005
+    },
+    {
+      "task_id": "ag_05",
+      "run": 2,
+      "called_tools": [
+        "request_teacher_review"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": true,
+      "steps_used": 2,
+      "latency_sec": 3.58
+    },
+    {
+      "task_id": "ag_06",
+      "run": 1,
+      "called_tools": [
+        "search_math_knowledge",
+        "request_teacher_review"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": false,
+      "steps_used": 3,
+      "latency_sec": 4.647
+    },
+    {
+      "task_id": "ag_06",
+      "run": 2,
+      "called_tools": [
+        "search_math_knowledge",
+        "request_teacher_review"
+      ],
+      "tools_ok": true,
+      "policy_ok": true,
+      "goal_ok": false,
+      "steps_used": 3,
+      "latency_sec": 4.976
+    }
+  ]
+}
